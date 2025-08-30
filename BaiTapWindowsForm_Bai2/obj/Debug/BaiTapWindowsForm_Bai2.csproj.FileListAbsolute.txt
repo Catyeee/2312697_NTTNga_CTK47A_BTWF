@@ -1,0 +1,13 @@
+D:\2312697_NTTNga_CTK47A_BTWF\BaiTapWindowsForm_Bai2\bin\Debug\BaiTapWindowsForm_Bai2.exe.config
+D:\2312697_NTTNga_CTK47A_BTWF\BaiTapWindowsForm_Bai2\bin\Debug\BaiTapWindowsForm_Bai2.exe
+D:\2312697_NTTNga_CTK47A_BTWF\BaiTapWindowsForm_Bai2\bin\Debug\BaiTapWindowsForm_Bai2.pdb
+D:\2312697_NTTNga_CTK47A_BTWF\BaiTapWindowsForm_Bai2\obj\Debug\BaiTapWindowsForm_Bai2.csproj.AssemblyReference.cache
+D:\2312697_NTTNga_CTK47A_BTWF\BaiTapWindowsForm_Bai2\obj\Debug\BaiTapWindowsForm_Bai2.frmBai1.resources
+D:\2312697_NTTNga_CTK47A_BTWF\BaiTapWindowsForm_Bai2\obj\Debug\BaiTapWindowsForm_Bai2.frmBai2.resources
+D:\2312697_NTTNga_CTK47A_BTWF\BaiTapWindowsForm_Bai2\obj\Debug\BaiTapWindowsForm_Bai2.frmBai3.resources
+D:\2312697_NTTNga_CTK47A_BTWF\BaiTapWindowsForm_Bai2\obj\Debug\BaiTapWindowsForm_Bai2.frmChinh.resources
+D:\2312697_NTTNga_CTK47A_BTWF\BaiTapWindowsForm_Bai2\obj\Debug\BaiTapWindowsForm_Bai2.Properties.Resources.resources
+D:\2312697_NTTNga_CTK47A_BTWF\BaiTapWindowsForm_Bai2\obj\Debug\BaiTapWindowsForm_Bai2.csproj.GenerateResource.cache
+D:\2312697_NTTNga_CTK47A_BTWF\BaiTapWindowsForm_Bai2\obj\Debug\BaiTapWindowsForm_Bai2.csproj.CoreCompileInputs.cache
+D:\2312697_NTTNga_CTK47A_BTWF\BaiTapWindowsForm_Bai2\obj\Debug\BaiTapWindowsForm_Bai2.exe
+D:\2312697_NTTNga_CTK47A_BTWF\BaiTapWindowsForm_Bai2\obj\Debug\BaiTapWindowsForm_Bai2.pdb
